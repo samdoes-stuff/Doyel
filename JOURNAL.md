@@ -26,3 +26,6 @@ https://lapse.hackclub.com/timelapse/qz0zXLF3QY7W
 
 # 04/12/2026
 
+Started to get hang of the sensors. Pololu guides are insane for study. 
+
+For my specific use case, I am working with [QTRX-MD-16A]{https://www.pololu.com/product/4456}
