@@ -21,7 +21,7 @@ Nothing for the schem right now. So update is just that
 ![alt text](Image/image.png)
 
 ## Recording 
-https://lapse.hackclub.com/timelapse/qz0zXLF3QY7W
+https://lapse.hackclub.com/timelapse/qz0zXLF3QY7W <br>
 https://lapse.hackclub.com/timelapse/qz0zXLF3QY7W
 
 # 04/12/2026
